@@ -218,7 +218,7 @@ export function WaterBodyDetails({ id }: { id: string }) {
         <h3>{waterBody.name}</h3>
 
         <div className="form-grid">
-          <div><strong>District:</strong> {waterBody.district || '—'}</div>
+          <div><strong>District(Область):</strong> {waterBody.district || '—'}</div>
           <div><strong>Location:</strong> {waterBody.locationDesc || '—'}</div>
           <div><strong>Latitude:</strong> {waterBody.latitude ?? '—'}</div>
           <div><strong>Longitude:</strong> {waterBody.longitude ?? '—'}</div>

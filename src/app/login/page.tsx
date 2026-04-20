@@ -38,8 +38,8 @@ export default function LoginPage() {
   return (
     <div className="centered">
       <form className="login-box stack" onSubmit={handleSubmit}>
-        <h1>Lakes Admin</h1>
-        <p>Вход администратора для работы с lakes-backend</p>
+        <h1>Admin Panel</h1>
+        <p>Admin logging in for lakes-backend</p>
 
         <label className="field">
           <span>Email</span>

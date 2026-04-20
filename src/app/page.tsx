@@ -10,6 +10,7 @@ import { Sidebar } from '@/components/Sidebar';
 import { PageHeader } from '@/components/PageHeader';
 import { KpiCard } from '@/components/KpiCard';
 import { UserManager } from '@/components/UserManager';
+import { Droplets, Users, LayoutDashboard, LogOut } from 'lucide-react';
 
 type User = {
   id: string;

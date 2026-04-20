@@ -4,6 +4,7 @@ import { ReactNode, useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { authStorage } from '@/lib/auth';
 import { Sidebar } from './Sidebar';
+import { Droplets, Users, LayoutDashboard, LogOut } from 'lucide-react';
 
 export function ProtectedShell({ children }: { children: ReactNode }) {
   const router = useRouter();

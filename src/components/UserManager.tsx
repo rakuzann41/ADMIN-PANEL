@@ -38,17 +38,17 @@ export function UserManager() {
   async function submit() {
     try {
       if (!form.email.trim()) {
-        alert('Введите email');
+        alert('Enter email');
         return;
       }
 
       if (!form.login.trim()) {
-        alert('Введите login');
+        alert('Enter login');
         return;
       }
 
       if (!editingId && !form.password.trim()) {
-        alert('Введите пароль');
+        alert('Enter password');
         return;
       }
 
@@ -77,7 +77,7 @@ export function UserManager() {
   }
 
   async function remove(id: string) {
-    if (!confirm('Удалить пользователя?')) return;
+    if (!confirm('Delete user?')) return;
 
     try {
       await api.deleteUser(id);
