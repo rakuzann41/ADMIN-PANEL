@@ -25,8 +25,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <span style={{ color: '#94a3b8' }}>— water bodies management system.</span>
           </div>
           <div style={{ display: 'flex', gap: '16px', color: '#94a3b8' }}>
-            <span>© 2025</span>
-            <span>v1.0.0</span>
+            <span>© 2026</span>
           </div>
         </footer>
     </html>
